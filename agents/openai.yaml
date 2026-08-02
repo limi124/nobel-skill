@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nobel Skill"
+  short_description: "Turn frontier literature into defensible research ideas"
+  default_prompt: "Use $nobel-skill to find a novel, feasible research direction grounded in top literature and available evidence."
